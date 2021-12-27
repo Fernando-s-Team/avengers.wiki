@@ -4,7 +4,7 @@
 2. Instalar dependencias
 
 ``` npm install
-o
+
 yarn install ```
 
 
