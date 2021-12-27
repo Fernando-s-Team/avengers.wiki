@@ -2,6 +2,7 @@
 
 1. Clonar proyecto
 2. Instalar dependencias
+
 ```npm install
 o
 yarn install```
