@@ -3,9 +3,9 @@
 1. Clonar proyecto
 2. Instalar dependencias
 
-```npm install
+``` npm install
 o
-yarn install```
+yarn install ```
 
 
-3. Ejecutar ```npm start```
+3. Ejecutar ``` npm start ```
